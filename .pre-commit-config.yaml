@@ -16,7 +16,7 @@ repos:
       - id: ruff-format
         args: [--config, .github/linters/.ruff.toml]
   - repo: https://github.com/rbubley/mirrors-prettier
-    rev: v3.10.1
+    rev: v3.10.3
     hooks:
       - id: prettier
         types_or: [markdown, yaml]
